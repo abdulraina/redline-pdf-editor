@@ -1,0 +1,7 @@
+.DS_Store
+Thumbs.db
+node_modules/
+*.log
+
+# OCR engine files are downloaded by get-ocr-engine.sh during the Render build
+lib/ocr/*.js
